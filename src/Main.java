@@ -89,29 +89,71 @@ public class Main {
 //        surfaceArea = prism.surfaceArea();
 //        System.out.println(vol);
 //        System.out.println(surfaceArea);
-        Spinner spinner = new Spinner(10);
-        spinner.spin();  System.out.println(spinner.getLastSpin());
-        System.out.println(spinner.getSpins());
-        System.out.println(spinner.getRunningTotal());
-        System.out.println(spinner.getAverage());
+//        Spinner spinner = new Spinner(10);
+//        spinner.spin();  System.out.println(spinner.getLastSpin());
+//        System.out.println(spinner.getSpins());
+//        System.out.println(spinner.getRunningTotal());
+//        System.out.println(spinner.getAverage());
+//
+//        spinner.spin();
+//        System.out.println(spinner.getLastSpin());
+//        System.out.println(spinner.getSpins());
+//        System.out.println(spinner.getRunningTotal());
+//        System.out.println(spinner.getAverage());
+//
+//        spinner.spin();
+//        System.out.println(spinner.getLastSpin());
+//        System.out.println(spinner.getSpins());
+//        System.out.println(spinner.getRunningTotal());
+//        System.out.println(spinner.getAverage());
+//
+//        spinner.spin();
+//        System.out.println(spinner.getLastSpin());
+//        System.out.println(spinner.getSpins());
+//        System.out.println(spinner.getRunningTotal());
+//        System.out.println(spinner.getAverage());
 
-        spinner.spin();
-        System.out.println(spinner.getLastSpin());
-        System.out.println(spinner.getSpins());
-        System.out.println(spinner.getRunningTotal());
-        System.out.println(spinner.getAverage());
+        // target goal of 120 minutes of activity
+        ActivityTracker tracker = new ActivityTracker(120);
+        int total = tracker.getMinutesOfActivity();
+        System.out.println(total);
+        int sessions = tracker.getActivitiesLogged();
+        System.out.println(sessions);
+        int maxMinTracked = tracker.getLongestSession();
+        System.out.println(maxMinTracked);
+        boolean goalMet = tracker.goalAchieved();
+        System.out.println(goalMet);
+        System.out.println(); // blank line
 
-        spinner.spin();
-        System.out.println(spinner.getLastSpin());
-        System.out.println(spinner.getSpins());
-        System.out.println(spinner.getRunningTotal());
-        System.out.println(spinner.getAverage());
 
-        spinner.spin();
-        System.out.println(spinner.getLastSpin());
-        System.out.println(spinner.getSpins());
-        System.out.println(spinner.getRunningTotal());
-        System.out.println(spinner.getAverage());
+        tracker.logMinutes(35);
+        System.out.println(tracker.getMinutesOfActivity());
+        System.out.println(tracker.getActivitiesLogged());
+        System.out.println(tracker.getLongestSession());
+        System.out.println(tracker.goalAchieved());
+        System.out.println(); // blank line
 
+
+        tracker.logMinutes(30);
+        System.out.println(tracker.getMinutesOfActivity());
+        System.out.println(tracker.getActivitiesLogged());
+        System.out.println(tracker.getLongestSession());
+        System.out.println(tracker.goalAchieved());
+        System.out.println(); // blank line
+
+
+        tracker.logMinutes(45);
+        System.out.println(tracker.getMinutesOfActivity());
+        System.out.println(tracker.getActivitiesLogged());
+        System.out.println(tracker.getLongestSession());
+        System.out.println(tracker.goalAchieved());
+        System.out.println(); // blank line
+
+
+        tracker.logMinutes(15);
+        System.out.println(tracker.getMinutesOfActivity());
+        System.out.println(tracker.getActivitiesLogged());
+        System.out.println(tracker.getLongestSession());
+        System.out.println(tracker.goalAchieved());
     }
 }
